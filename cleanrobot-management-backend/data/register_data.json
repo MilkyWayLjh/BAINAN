@@ -1,0 +1,17 @@
+[
+    {
+        "username": "Sylas_test",
+        "password": "123123",
+        "telephone": "13311122299"
+    }, 
+    {
+        "username": "Yasuo_test",
+        "password": "123123",
+        "telephone":  "13311122288"
+    }, 
+    {
+        "username": "Zed_test",
+        "password": "123123",
+        "telephone":  "13311122266"
+    }
+]

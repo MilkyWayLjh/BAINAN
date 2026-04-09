@@ -1,0 +1,98 @@
+2026-01-25 12:53:18,913 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-25 13:13:41,590 - common.logger - ERROR - base.py:76 - Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a55092cc
+	0x7ff7a550c3b4
+	0x7ff7a550c47f
+	0x7ff7a55592e5
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-25 13:19:35,212 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-25 13:35:51,417 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-25 14:26:16,151 - common.logger - ERROR - base.py:331 - 鼠标操作失败, 原因为: move_to requires a WebElement
+2026-01-25 14:26:50,751 - common.logger - ERROR - base.py:331 - 鼠标操作失败, 原因为: move_to requires a WebElement

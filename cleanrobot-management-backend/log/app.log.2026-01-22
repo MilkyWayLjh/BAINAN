@@ -1,0 +1,281 @@
+2026-01-22 16:35:41,273 - common.logger - ERROR - base.py:76 - selenium.webdriver.remote.webdriver.WebDriver.find_element() argument after * must be an iterable, not NoneType
+2026-01-22 16:35:41,274 - common.logger - ERROR - base.py:273 - 暂不支持此方法
+2026-01-22 16:35:51,294 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:36:02,959 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:36:13,037 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:36:24,101 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:37:08,161 - common.logger - ERROR - base.py:76 - selenium.webdriver.remote.webdriver.WebDriver.find_element() argument after * must be an iterable, not NoneType
+2026-01-22 16:37:08,161 - common.logger - ERROR - base.py:273 - 暂不支持此方法
+2026-01-22 16:37:18,346 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:37:34,704 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:37:44,740 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:37:55,830 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:47:52,691 - common.logger - ERROR - base.py:76 - selenium.webdriver.remote.webdriver.WebDriver.find_element() argument after * must be an iterable, not WebElement
+2026-01-22 16:48:02,795 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:48:19,159 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:48:29,239 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+
+2026-01-22 16:48:40,319 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73fb888e5
+	0x7ff73fb88940
+	0x7ff73f96165d
+	0x7ff73f9b9a33
+	0x7ff73f9b9d3c
+	0x7ff73fa0df67
+	0x7ff73fa0ac97
+	0x7ff73f9aac29
+	0x7ff73f9aba93
+	0x7ff73fea0640
+	0x7ff73fe9af80
+	0x7ff73feb96e6
+	0x7ff73fba5de4
+	0x7ff73fbaed8c
+	0x7ff73fb92004
+	0x7ff73fb921b5
+	0x7ff73fb77ee2
+	0x7ff9d8fbdbe7
+	0x7ff9da265a4c
+

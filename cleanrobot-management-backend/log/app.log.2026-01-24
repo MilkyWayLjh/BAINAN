@@ -1,0 +1,434 @@
+2026-01-24 18:23:46,856 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:23:46,857 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: 'NoneType' object has no attribute 'send_keys'
+2026-01-24 18:26:11,661 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: Message: element not interactable
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a5501465
+	0x7ff7a55534c9
+	0x7ff7a55514b9
+	0x7ff7a5581fda
+	0x7ff7a554c746
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:27:03,634 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: Message: element not interactable
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a5501465
+	0x7ff7a55534c9
+	0x7ff7a55514b9
+	0x7ff7a5581fda
+	0x7ff7a554c746
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:28:26,143 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:28:26,143 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: 'NoneType' object has no attribute 'send_keys'
+2026-01-24 18:29:32,431 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:29:32,432 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: 'NoneType' object has no attribute 'send_keys'
+2026-01-24 18:30:21,953 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:30:21,953 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: 'NoneType' object has no attribute 'send_keys'
+2026-01-24 18:33:45,620 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:35:56,214 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:44:32,260 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: Message: element not interactable
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a5501465
+	0x7ff7a55534c9
+	0x7ff7a55514b9
+	0x7ff7a5581fda
+	0x7ff7a554c746
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:44:33,297 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: Message: element not interactable
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a5501465
+	0x7ff7a55534c9
+	0x7ff7a55514b9
+	0x7ff7a5581fda
+	0x7ff7a554c746
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:44:34,332 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: Message: element not interactable
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a5501465
+	0x7ff7a55534c9
+	0x7ff7a55514b9
+	0x7ff7a5581fda
+	0x7ff7a554c746
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:45:11,960 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: Message: element not interactable
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a5501465
+	0x7ff7a55534c9
+	0x7ff7a55514b9
+	0x7ff7a5581fda
+	0x7ff7a554c746
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:45:12,992 - common.logger - ERROR - base.py:368 - 键盘操作失败, 原因为: Message: element not interactable
+  (Session info: chrome=144.0.7559.96); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a5501465
+	0x7ff7a55534c9
+	0x7ff7a55514b9
+	0x7ff7a5581fda
+	0x7ff7a554c746
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:54:35,492 - common.logger - ERROR - base.py:76 - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.96)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a54d91b1
+	0x7ff7a55897e6
+	0x7ff7a55aa5c2
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:54:35,492 - common.logger - ERROR - base.py:76 - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.96)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a54d91b1
+	0x7ff7a55897e6
+	0x7ff7a55aa5c2
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:55:06,176 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:55:32,669 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
+2026-01-24 18:56:32,021 - common.logger - ERROR - base.py:76 - Message: 元素定位失败
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7a57288e5
+	0x7ff7a5728940
+	0x7ff7a550165d
+	0x7ff7a5559a33
+	0x7ff7a5559d3c
+	0x7ff7a55adf67
+	0x7ff7a55aac97
+	0x7ff7a554ac29
+	0x7ff7a554ba93
+	0x7ff7a5a40640
+	0x7ff7a5a3af80
+	0x7ff7a5a596e6
+	0x7ff7a5745de4
+	0x7ff7a574ed8c
+	0x7ff7a5732004
+	0x7ff7a57321b5
+	0x7ff7a5717ee2
+	0x7fff6c61dbe7
+	0x7fff6d305a4c
+
